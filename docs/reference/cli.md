@@ -72,6 +72,8 @@ python3 -m src.facility_data build .
 
 `--hold`は実地調査を待つ保留を記録します。`--reason`を必須とし、OSMとWikidataの参照を解除してUUID・座標・既存の`schema:subjectOf`を残し、カテゴリ判断を取り消します。保留中は月次更新の関連付け再評価、Jev、確認Issueの対象になりません。解除は`--osm-id`または`--choice none`で行います。公開物は次のビルドで更新します。
 
+Place recordがまだない検索入力でも、`--hold`と`--osm-id`の自動保留は同じように記録できます。この場合`data/places.jsonld`にrecordは作らず、判断記録だけを更新します。`previous`は`--hold`なら`null`、自動保留なら指定要素です。解除に`--osm-id`を使うと、その時点でPlace recordが作られます。
+
 編集者は`--editor NAME`を指定するか、リポジトリのgit `user.name`から取ります。
 
 入力が不正な場合、コマンドは `ERROR: <理由>` を出力し、終了コード 1 で停止します。

@@ -39,34 +39,36 @@ def _hold(root: Path, query_id: str, reason: str | None, editor: str | None, pre
         raise ValueError(f"search input not found: {query_id}")
     document = _read_json(root / "data/places.jsonld")
     place = next((p for p in document["@graph"] if p["@id"] == f"urn:uuid:{query_id}"), None)
-    if place is None:
-        raise ValueError(f"place not found: {query_id}")
     editor = editor or subprocess.run(["git", "config", "--get", "user.name"], cwd=root, capture_output=True, text=True).stdout.strip()
     if not editor:
         raise ValueError("editor is required: pass --editor or set git user.name")
     now = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
-    entry = hold_entry(previous or current_id(place), reason.strip(), editor, now)
+    entry = hold_entry(previous or (current_id(place) if place is not None else None), reason.strip(), editor, now)
     issues = validate_hold(entry)
     if issues:
         raise ValueError("; ".join(issues))
     ledger = _read_json(root / "data/osm-decisions.json")
     if ledger.get("version") != 1 or not isinstance(ledger.get("facilities"), dict):
         raise ValueError("invalid OSM decision ledger")
+    categories_path = root / "data/categories.json"
+    categories = None
+    if place is not None:
+        place.pop("rdfs:seeAlso", None)
+        if categories_path.exists() and (root / "data/category-vocabulary.jsonld").exists():
+            codes = facility_categories.load_vocabulary(root)
+            categories = _read_json(categories_path)
+            issues = facility_categories.validate_decisions(categories, codes)
+            if issues:
+                raise ValueError("; ".join(issues))
+            categories["facilities"].pop(query_id, None)
+        validate_jsonld_document(document)
     ledger = copy.deepcopy(ledger)
     ledger["facilities"][query_id] = entry
-    place.pop("rdfs:seeAlso", None)
-    categories_path = root / "data/categories.json"
-    if categories_path.exists() and (root / "data/category-vocabulary.jsonld").exists():
-        codes = facility_categories.load_vocabulary(root)
-        categories = _read_json(categories_path)
-        issues = facility_categories.validate_decisions(categories, codes)
-        if issues:
-            raise ValueError("; ".join(issues))
-        categories["facilities"].pop(query_id, None)
-        _write_json(categories_path, categories)
-    validate_jsonld_document(document)
     _write_json(root / "data/osm-decisions.json", ledger)
-    _write_json(root / "data/places.jsonld", document)
+    if categories is not None:
+        _write_json(categories_path, categories)
+    if place is not None:
+        _write_json(root / "data/places.jsonld", document)
 
 
 def _image_place(root: Path, query_id: str) -> tuple[dict[str, Any], dict[str, Any]]:
@@ -268,8 +270,9 @@ def main(argv:list[str]|None=None)->int:
                     print(f"WARNING: {problem}ため、{choice} の収録を確認していません")
                 elif choice not in retained:
                     reason=f"OSMミラー（{version}）に要素未収録のため自動保留。ミラー更新後に assoc --osm-id で再確認"
+                    _hold(root,args.query_id,reason,args.editor,previous=choice)
                     print(f"WARNING: {choice} は保持スナップショットに未収録のため、保留として記録しました。ミラー更新後に同じ --osm-id で再実行すると確定します")
-                    _hold(root,args.query_id,reason,args.editor,previous=choice); return 0
+                    return 0
             evidence={"target":{k:query[k] for k in ("id","name","coordinates","qid") if k in query},
                       "candidates":[] if candidate is None else [candidate]}
             editor=args.editor or subprocess.run(["git","config","--get","user.name"],cwd=root,capture_output=True,text=True).stdout.strip()

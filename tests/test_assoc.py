@@ -159,6 +159,52 @@ class AssocTests(unittest.TestCase):
         self.assertEqual(b"previous publication", (self.root / "site/places.jsonld").read_bytes())
         self.assertNotIn(self.query_id, json.loads((self.root / "data/categories.json").read_text(encoding="utf-8"))["facilities"])
 
+    def test_hold_without_a_place_record_records_the_hold_only(self):
+        before = (self.root / "data/places.jsonld").read_bytes()
+        buffer = io.StringIO()
+        with contextlib.redirect_stdout(buffer):
+            code = fac_cli.main(["assoc", str(self.root), self.query_id, "--hold",
+                                 "--reason", "実地調査待ち", "--editor", "tester"])
+        self.assertEqual(0, code)
+        self.assertEqual("", buffer.getvalue())
+        entry = self.ledger_entry()
+        self.assertEqual("hold", entry["status"])
+        self.assertEqual("実地調査待ち", entry["reason"])
+        self.assertIsNone(entry["previous"])
+        self.assertEqual("tester", entry["human"]["editor"])
+        self.assertEqual(before, (self.root / "data/places.jsonld").read_bytes())
+
+    def test_unrecorded_element_holds_without_a_place_record(self):
+        self.write_snapshot([])
+        code, output = self.run_assoc_output("--osm-id", "node/7", elements=self.element)
+        self.assertEqual(0, code)
+        self.assertIn("未収録", output)
+        entry = self.ledger_entry()
+        self.assertEqual("hold", entry["status"])
+        self.assertEqual("node/7", entry["previous"])
+        self.assertEqual([], json.loads((self.root / "data/places.jsonld").read_text(encoding="utf-8"))["@graph"])
+
+    def test_hold_without_a_place_record_is_lifted_by_the_first_association(self):
+        self.write_snapshot([])
+        self.assertEqual(0, self.run_assoc("--osm-id", "node/7", elements=self.element))
+        self.assertEqual("hold", self.ledger_entry()["status"])
+        self.write_snapshot(self.element())
+        self.assertEqual(0, self.run_assoc("--osm-id", "node/7", elements=self.element))
+        entry = self.ledger_entry()
+        self.assertEqual("decided", entry["status"])
+        places = json.loads((self.root / "data/places.jsonld").read_text(encoding="utf-8"))["@graph"]
+        self.assertEqual([f"urn:uuid:{self.query_id}"], [place["@id"] for place in places])
+        self.assertEqual(["https://www.openstreetmap.org/node/7"], places[0]["rdfs:seeAlso"])
+
+    def test_unrecorded_element_reports_its_hold_only_after_recording(self):
+        self.write_snapshot([])
+        with patch("src.fac_cli._hold", side_effect=ValueError("保存に失敗")):
+            buffer = io.StringIO()
+            with contextlib.redirect_stdout(buffer):
+                code = self.run_assoc("--osm-id", "node/7", elements=self.element)
+        self.assertEqual(1, code)
+        self.assertNotIn("保留として記録しました", buffer.getvalue())
+
     def test_hold_requires_a_reason(self):
         self.seed_place()
         self.assertEqual(1, fac_cli.main(["assoc", str(self.root), self.query_id, "--hold", "--editor", "tester"]))

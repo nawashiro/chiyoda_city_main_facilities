@@ -94,4 +94,4 @@ OSMとWikidataの公式HTTPS URIを`rdfs:seeAlso`へ設定します。OSM IDは`
 
 `data/osm-decisions.json`は施設ごとのOSM関連付けの判断を保存します。エントリは`status`を持ち、`decided`、`no_candidates`、`needs_review`、`hold`のいずれかです。
 
-`status: hold`は実地調査を待つ保留です。`reason`、`previous`（解除したOSM ID。なければ`null`）、`human`（`editor`と`editedAt`）を必要とし、専用CLIの`./fac assoc --hold`だけが記録します。保留中はOSM参照とWikidata参照を公開せず、カテゴリ判断も取り消します。解除は`./fac assoc --osm-id`または`./fac assoc --choice none`で行います。
+`status: hold`は実地調査を待つ保留です。`reason`、`previous`（解除したOSM ID。なければ`null`）、`human`（`editor`と`editedAt`）を必要とし、専用CLIの`./fac assoc --hold`だけが記録します。Place recordのない検索入力の保留も同じ形で保存し、`previous`には`--hold`なら`null`、スナップショット未収録による自動保留なら指定要素が入ります。`data/places.jsonld`にはrecordを作りません。保留中はOSM参照とWikidata参照を公開せず、カテゴリ判断も取り消します。解除は`./fac assoc --osm-id`または`./fac assoc --choice none`で行います。recordのない保留を`--osm-id`で解除すると、その時点でPlace recordが作られます。
