@@ -1,5 +1,5 @@
 {
-  "version": "202611210100",
+  "version": "202611280100",
   "elements": [
     {
       "type": "node",
@@ -643,7 +643,13 @@
         "healthcare": "clinic",
         "name": "千代田保健所",
         "name:en": "Chiyoda Public Health Center",
-        "name:ja": "千代田保健所"
+        "name:ja": "千代田保健所",
+        "opening_hours": "Mo-Fr 08:30-17:00; PH off; Dec 29-Jan 3 off",
+        "operator": "千代田区",
+        "operator:type": "government",
+        "phone": "+81-3-5211-8161",
+        "website": "https://www.city.chiyoda.lg.jp/shisetsu/hokenjo/chiyoda-hokenjo.html",
+        "wikimedia_commons": "File:千代田保健所.jpg"
       }
     },
     {
@@ -1154,6 +1160,22 @@
         "phone": "+81-3-3556-8471",
         "website": "https://www.ai-port.jp/kojimachi/",
         "wikimedia_commons": "File:千代田区 子育てひろば あい・ぽーと麹町.png"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14423150836,
+      "lon": 139.7401051,
+      "lat": 35.6856693,
+      "tags": {
+        "amenity": "townhall",
+        "email": "koujimachi@city.chiyoda.lg.jp",
+        "fax": "+81-3-5276-5937",
+        "name": "千代田区 麹町出張所・区民館",
+        "opening_hours": "Mo-Fr 08:30-17:00; PH off; Dec 29-Jan 3 off",
+        "operator": "千代田区",
+        "phone": "+81-3-3263-3831",
+        "wikimedia_commons": "File:千代田区麹町出張所・区民館.jpg"
       }
     },
     {
@@ -1977,7 +1999,6 @@
         "source": "Bing",
         "website": "https://chiyoda.schoolweb.ne.jp/1310164",
         "wikidata": "Q81916362",
-        "wikipeda": "ja:千代田区立富士見小学校",
         "wikipedia": "ja:千代田区立富士見小学校"
       }
     },

@@ -486,6 +486,19 @@
         "https://www.openstreetmap.org/node/1420763756",
         "https://www.wikidata.org/entity/Q17988745"
       ],
+      "schema:image": {
+        "@type": [
+          "schema:ImageObject"
+        ],
+        "schema:contentUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ishikawa_Takeyoshi_Memorial_Library.JPG",
+        "schema:license": "Public domain",
+        "schema:creator": {
+          "@type": [
+            "schema:Person"
+          ],
+          "schema:name": "Abasaa"
+        }
+      },
       "schema:keywords": [
         {
           "@id": "urn:uuid:5e39eca0-e02b-5366-bacd-0ef8f65dfb9c"
@@ -1084,6 +1097,19 @@
       "rdfs:seeAlso": [
         "https://www.openstreetmap.org/node/3774437979"
       ],
+      "schema:image": {
+        "@type": [
+          "schema:ImageObject"
+        ],
+        "schema:contentUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/%E5%8D%83%E4%BB%A3%E7%94%B0%E4%BF%9D%E5%81%A5%E6%89%80.jpg",
+        "schema:license": "https://creativecommons.org/licenses/by-sa/4.0",
+        "schema:creator": {
+          "@type": [
+            "schema:Person"
+          ],
+          "schema:name": "Irure veniam"
+        }
+      },
       "schema:keywords": [
         {
           "@id": "urn:uuid:8e222f92-c9b4-5cf6-866a-6175b120f29a"
@@ -3217,6 +3243,58 @@
       "schema:keywords": [
         {
           "@id": "urn:uuid:930b048c-4b4d-516e-99db-0859db653b21"
+        }
+      ]
+    },
+    {
+      "@id": "urn:uuid:01a22420-b243-7834-8f5a-3c2bcf97645b",
+      "@type": [
+        "schema:Place"
+      ],
+      "rdfs:seeAlso": [
+        "https://www.openstreetmap.org/node/14423150836"
+      ],
+      "schema:geo": {
+        "@type": "schema:GeoCoordinates",
+        "schema:longitude": 139.7401051,
+        "schema:latitude": 35.6856693
+      },
+      "schema:subjectOf": [
+        {
+          "@type": "schema:WebPage",
+          "schema:url": "https://walkingnavi.com/list_route.php?grp=5&no=1278&lang=ja",
+          "schema:name": "言葉の道案内",
+          "schema:provider": {
+            "@type": "schema:Organization",
+            "schema:name": "言葉の道案内"
+          }
+        },
+        {
+          "@type": "schema:WebPage",
+          "schema:url": "https://www.lwd.tokyo/public#:~:text=%E2%91%B1%20%E9%BA%B9%E7%94%BA%E5%87%BA%E5%BC%B5%E6%89%80%E3%83%BB%E5%8C%BA%E6%B0%91%E9%A4%A8",
+          "schema:name": "東京バリアフリーマップ",
+          "schema:provider": {
+            "@type": "schema:Organization",
+            "schema:name": "東京バリアフリーマップ"
+          }
+        }
+      ],
+      "schema:image": {
+        "@type": [
+          "schema:ImageObject"
+        ],
+        "schema:contentUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E9%BA%B9%E7%94%BA%E5%87%BA%E5%BC%B5%E6%89%80%E3%83%BB%E5%8C%BA%E6%B0%91%E9%A4%A8.jpg",
+        "schema:license": "https://creativecommons.org/licenses/by-sa/4.0",
+        "schema:creator": {
+          "@type": [
+            "schema:Person"
+          ],
+          "schema:name": "Irure veniam"
+        }
+      },
+      "schema:keywords": [
+        {
+          "@id": "urn:uuid:d4d8074f-f7d1-5fab-9df5-d751e3e1cc21"
         }
       ]
     },

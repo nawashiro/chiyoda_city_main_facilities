@@ -1871,6 +1871,40 @@
       "rdfs:seeAlso": [
         "https://www.openstreetmap.org/node/14337525601"
       ]
+    },
+    {
+      "@id": "urn:uuid:01a22420-b243-7834-8f5a-3c2bcf97645b",
+      "@type": [
+        "schema:Place"
+      ],
+      "rdfs:seeAlso": [
+        "https://www.openstreetmap.org/node/14423150836"
+      ],
+      "schema:geo": {
+        "@type": "schema:GeoCoordinates",
+        "schema:longitude": 139.7401051,
+        "schema:latitude": 35.6856693
+      },
+      "schema:subjectOf": [
+        {
+          "@type": "schema:WebPage",
+          "schema:url": "https://walkingnavi.com/list_route.php?grp=5&no=1278&lang=ja",
+          "schema:name": "言葉の道案内",
+          "schema:provider": {
+            "@type": "schema:Organization",
+            "schema:name": "言葉の道案内"
+          }
+        },
+        {
+          "@type": "schema:WebPage",
+          "schema:url": "https://www.lwd.tokyo/public#:~:text=%E2%91%B1%20%E9%BA%B9%E7%94%BA%E5%87%BA%E5%BC%B5%E6%89%80%E3%83%BB%E5%8C%BA%E6%B0%91%E9%A4%A8",
+          "schema:name": "東京バリアフリーマップ",
+          "schema:provider": {
+            "@type": "schema:Organization",
+            "schema:name": "東京バリアフリーマップ"
+          }
+        }
+      ]
     }
   ]
 }

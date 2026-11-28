@@ -558,6 +558,11 @@
       "editor": "Navi",
       "editedAt": "2026-11-23T05:43:50Z",
       "osmId": "way/187756645"
+    },
+    "01a22420-b243-7834-8f5a-3c2bcf97645b": {
+      "category": "1304",
+      "method": "rule",
+      "osmId": "node/14423150836"
     }
   }
 }

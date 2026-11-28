@@ -14972,6 +14972,44 @@
       },
       "choice": "node/14337525601",
       "method": "human"
+    },
+    "01a22420-b243-7834-8f5a-3c2bcf97645b": {
+      "evidence": {
+        "target": {
+          "id": "01a22420-b243-7834-8f5a-3c2bcf97645b",
+          "name": "千代田区麹町出張所・区民館",
+          "coordinates": [
+            139.7401051,
+            35.6856693
+          ]
+        },
+        "candidates": [
+          {
+            "recordId": "node/14423150836",
+            "name": "千代田区 麹町出張所・区民館",
+            "coordinates": [
+              139.7401051,
+              35.6856693
+            ],
+            "qid": null,
+            "tags": {
+              "amenity": "townhall",
+              "name": "千代田区 麹町出張所・区民館",
+              "operator": "千代田区"
+            }
+          }
+        ]
+      },
+      "evidenceHash": "7ff6f7dc32f0c0790f91e83e84690b0fe570cf32149168ac956e30b6b9a2c50f",
+      "current": "node/14423150836",
+      "status": "decided",
+      "choice": "node/14423150836",
+      "method": "human",
+      "human": {
+        "choice": "node/14423150836",
+        "editor": "nawashiro",
+        "editedAt": "2026-11-28T21:50:31Z"
+      }
     }
   }
 }
