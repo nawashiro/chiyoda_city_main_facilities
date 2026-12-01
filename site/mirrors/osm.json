@@ -1,5 +1,5 @@
 {
-  "version": "202611280100",
+  "version": "202612010100",
   "elements": [
     {
       "type": "node",
@@ -112,7 +112,10 @@
       "lon": 139.779126,
       "lat": 35.699902,
       "tags": {
-        "addr:full": "東京都千代田区神田和泉町1",
+        "addr:block_number": "1",
+        "addr:city": "千代田区",
+        "addr:neighbourhood": "神田和泉町",
+        "addr:province": "東京都",
         "amenity": "hospital",
         "healthcare": "hospital",
         "name": "三井記念病院",
@@ -368,7 +371,11 @@
       "lat": 35.680424,
       "tags": {
         "access": "permit",
-        "addr:full": "東京都千代田区隼町4-2",
+        "addr:block_number": "4",
+        "addr:city": "千代田区",
+        "addr:housenumber": "2",
+        "addr:neighbourhood": "隼町",
+        "addr:province": "東京都",
         "amenity": "library",
         "name": "最高裁判所図書館",
         "name:en": "Supreme Court Library",

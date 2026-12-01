@@ -1,6 +1,6 @@
 {
   "sourceId": "wikidata",
-  "retrievedAt": "2026-11-23T06:33:50+00:00",
+  "retrievedAt": "2026-12-01T21:15:51+00:00",
   "entities": {
     "Q106020484": {
       "pageid": 101358885,
@@ -19243,8 +19243,8 @@
       "pageid": 1090248,
       "ns": 0,
       "title": "Q1143602",
-      "lastrevid": 2547808517,
-      "modified": "2026-09-19T22:37:59Z",
+      "lastrevid": 2574112049,
+      "modified": "2026-11-23T17:38:13Z",
       "type": "item",
       "id": "Q1143602",
       "labels": {
@@ -22516,6 +22516,11 @@
         "jawiki": {
           "site": "jawiki",
           "title": "宮内庁",
+          "badges": []
+        },
+        "kawiki": {
+          "site": "kawiki",
+          "title": "საიმპერატორო კარის სააგენტო",
           "badges": []
         },
         "kowiki": {
@@ -49567,8 +49572,8 @@
       "pageid": 209455,
       "ns": 0,
       "title": "Q214051",
-      "lastrevid": 2550833364,
-      "modified": "2026-09-29T10:45:23Z",
+      "lastrevid": 2574911730,
+      "modified": "2026-11-25T19:34:11Z",
       "type": "item",
       "id": "Q214051",
       "labels": {
@@ -55116,6 +55121,23 @@
                 ]
               }
             ]
+          }
+        ],
+        "P15014": [
+          {
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P15014",
+              "hash": "61d6f5832c984ebbbc5ed3a665cd062b9517b70b",
+              "datavalue": {
+                "value": "千代田区/3753638",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            },
+            "type": "statement",
+            "id": "Q214051$62959f59-4058-f95e-3703-56eb8817860e",
+            "rank": "normal"
           }
         ]
       },
@@ -106804,8 +106826,8 @@
       "pageid": 6707986,
       "ns": 0,
       "title": "Q6854971",
-      "lastrevid": 2501639915,
-      "modified": "2026-06-03T20:45:08Z",
+      "lastrevid": 2575548057,
+      "modified": "2026-11-27T17:46:26Z",
       "type": "item",
       "id": "Q6854971",
       "labels": {
@@ -106875,7 +106897,7 @@
         },
         "de": {
           "language": "de",
-          "value": "Nihonbashi (Fluss)"
+          "value": "Nihonbashi"
         },
         "uz": {
           "language": "uz",

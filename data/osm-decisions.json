@@ -36,7 +36,9 @@
             ],
             "qid": null,
             "tags": {
-              "addr:full": "東京都千代田区神田司町2-16",
+              "addr:block_number": "16",
+              "addr:city": "千代田区",
+              "addr:neighbourhood": "神田司町二丁目",
               "amenity": "kindergarten",
               "name": "千代田幼稚園",
               "name:en": "Chiyoda Kindergarten",
@@ -301,7 +303,7 @@
           }
         ]
       },
-      "evidenceHash": "9fc08ec9429788806eea6ed6530e3fdeca1fae03a57264851d82f18f6b02949c",
+      "evidenceHash": "362cbc2330e5ce56f29d8a6cbe8da91bf68edbcf69257c42c406e3497b3d51f1",
       "current": "node/5285952021",
       "status": "decided",
       "choice": "node/5285952021",
@@ -1316,7 +1318,9 @@
             ],
             "qid": null,
             "tags": {
-              "addr:full": "東京都千代田区神田司町2-16",
+              "addr:block_number": "16",
+              "addr:city": "千代田区",
+              "addr:neighbourhood": "神田司町二丁目",
               "amenity": "kindergarten",
               "name": "千代田幼稚園",
               "name:en": "Chiyoda Kindergarten",
@@ -1670,7 +1674,7 @@
           }
         ]
       },
-      "evidenceHash": "204aa736a9cc4dc6566404d889f99617814fee1ad0107bbbef01fbb1d50ff6aa",
+      "evidenceHash": "53eb8634269cda85ec08f95b93f2c46d076b3303df25ecf92c49110491db14e6",
       "current": "way/187756642",
       "status": "decided",
       "choice": "way/187756642",
@@ -3700,7 +3704,9 @@
               "healthcare": "clinic",
               "name": "千代田保健所",
               "name:en": "Chiyoda Public Health Center",
-              "name:ja": "千代田保健所"
+              "name:ja": "千代田保健所",
+              "operator": "千代田区",
+              "website": "https://www.city.chiyoda.lg.jp/shisetsu/hokenjo/chiyoda-hokenjo.html"
             }
           },
           {
@@ -3845,7 +3851,7 @@
           }
         ]
       },
-      "evidenceHash": "5bb32af6445144b98b814e946ba06edfe59e1c0d03cff91d8d79fb2f876097d6",
+      "evidenceHash": "a9495890e43cd2ec8062f525186dafc04a4798cec8730298e774154b66536711",
       "current": "node/3774437979",
       "status": "decided",
       "choice": "node/3774437979",
@@ -4955,7 +4961,10 @@
             ],
             "qid": null,
             "tags": {
-              "addr:full": "東京都千代田区西神田2-6-2",
+              "addr:block_number": "6",
+              "addr:city": "千代田区",
+              "addr:housenumber": "2",
+              "addr:neighbourhood": "西神田二丁目",
               "amenity": "childcare",
               "name": "西神田保育園",
               "name:en": "Nishi-kanda Nursery",
@@ -5075,7 +5084,7 @@
           }
         ]
       },
-      "evidenceHash": "8b3c762cf0decee4bed11b834c7a8dd31e7a72394b0e67a447600e178a908de0",
+      "evidenceHash": "8760ab8de36ecd8ff9bc2492074a65c4cc25b0ddb616706876f980c51a96ed7c",
       "current": "relation/9323146",
       "status": "decided",
       "human": {
@@ -6227,7 +6236,10 @@
             ],
             "qid": "Q11515702",
             "tags": {
-              "addr:full": "東京都千代田区隼町4-2",
+              "addr:block_number": "4",
+              "addr:city": "千代田区",
+              "addr:housenumber": "2",
+              "addr:neighbourhood": "隼町",
               "amenity": "library",
               "name": "最高裁判所図書館",
               "name:en": "Supreme Court Library",
@@ -6238,7 +6250,7 @@
           }
         ]
       },
-      "evidenceHash": "3ed6abd3ea8f6539fdad154acc4200623a8a48ff7d8dd6e5263537c5d089fea0",
+      "evidenceHash": "6e83a820c4a349844d1e824e8bf73dc7f34148db1ed60b0bc72729ade37d6c56",
       "current": "node/1420781684",
       "status": "decided",
       "choice": "node/1420781684",
@@ -13606,10 +13618,10 @@
         ]
       },
       "evidenceHash": "ae1af8348c6da550fb023a4c24cf515aab8dc0ed95a21df57ec2da2516bdc53f",
-      "current": "node/14344607026",
+      "current": "way/460729041",
       "status": "decided",
       "choice": "way/460729041",
-      "method": "qid"
+      "method": "source_record"
     },
     "01a1e8ab-f14e-7d43-bf8c-022b06f17c7c": {
       "evidence": {
@@ -13861,7 +13873,9 @@
             ],
             "qid": "Q11354313",
             "tags": {
-              "addr:full": "東京都千代田区神田和泉町1",
+              "addr:block_number": "1",
+              "addr:city": "千代田区",
+              "addr:neighbourhood": "神田和泉町",
               "amenity": "hospital",
               "healthcare": "hospital",
               "name": "三井記念病院",
@@ -13871,7 +13885,7 @@
           }
         ]
       },
-      "evidenceHash": "ca24fafaf60a4a7a1ce8cf404b7fa72f8d8b5332c9b9a31e9290cae523886b6f",
+      "evidenceHash": "beedd4f7accd92effacf24d12f08044d76010bc9cc54a4dc6e3f3dc242ec49e3",
       "current": "node/1420765470",
       "status": "decided",
       "choice": "node/1420765470",
@@ -14201,7 +14215,9 @@
             ],
             "qid": null,
             "tags": {
-              "addr:full": "東京都千代田区神田司町2-16",
+              "addr:block_number": "16",
+              "addr:city": "千代田区",
+              "addr:neighbourhood": "神田司町二丁目",
               "amenity": "kindergarten",
               "name": "千代田幼稚園",
               "name:en": "Chiyoda Kindergarten",
@@ -14416,7 +14432,7 @@
           }
         ]
       },
-      "evidenceHash": "1e5de9cdb1bc4519a7189acf0de2019d8d40f8112c59584a87a36f836da254b7",
+      "evidenceHash": "ddb904c34d99cfc4c3f1cb2c3011116df837844b89a0b05214bde1e367e84ee9",
       "current": "way/187756645",
       "status": "decided",
       "human": {
@@ -14985,6 +15001,23 @@
         },
         "candidates": [
           {
+            "recordId": "node/1420800545",
+            "name": "麹町幼稚園",
+            "coordinates": [
+              139.740068,
+              35.685526
+            ],
+            "qid": null,
+            "tags": {
+              "addr:block_number": "8",
+              "addr:city": "千代田区",
+              "addr:neighbourhood": "麹町二丁目",
+              "amenity": "kindergarten",
+              "name": "麹町幼稚園",
+              "operator": "東京都千代田区"
+            }
+          },
+          {
             "recordId": "node/14423150836",
             "name": "千代田区 麹町出張所・区民館",
             "coordinates": [
@@ -14997,19 +15030,73 @@
               "name": "千代田区 麹町出張所・区民館",
               "operator": "千代田区"
             }
+          },
+          {
+            "recordId": "node/1457723187",
+            "name": "麹町プール",
+            "coordinates": [
+              139.7400501,
+              35.6856634
+            ],
+            "qid": null,
+            "tags": {
+              "name": "麹町プール"
+            }
+          },
+          {
+            "recordId": "node/4045300252",
+            "name": "麹町出張所",
+            "coordinates": [
+              139.7399212,
+              35.6857589
+            ],
+            "qid": null,
+            "tags": {
+              "name": "麹町出張所",
+              "operator": "千代田区コミュニティバス"
+            }
+          },
+          {
+            "recordId": "node/6334560035",
+            "name": "アイルランド大使館",
+            "coordinates": [
+              139.7405842,
+              35.6856278
+            ],
+            "qid": null,
+            "tags": {
+              "name": "アイルランド大使館",
+              "office": "diplomatic"
+            }
+          },
+          {
+            "recordId": "way/179565779",
+            "name": "千代田区立 麹町小学校",
+            "coordinates": [
+              139.73976635000002,
+              35.68533445
+            ],
+            "qid": "Q11405301",
+            "tags": {
+              "amenity": "school",
+              "name": "千代田区立 麹町小学校",
+              "name:en": "Kōjimachi Chidoya elementary school",
+              "name:ja": "千代田区立 麹町小学校",
+              "wikidata": "Q11405301"
+            }
           }
         ]
       },
-      "evidenceHash": "7ff6f7dc32f0c0790f91e83e84690b0fe570cf32149168ac956e30b6b9a2c50f",
+      "evidenceHash": "ffaf271190d40ef83c0a43f3e41ef7b9d41c042bd1aac26e12962ef376f4a03c",
       "current": "node/14423150836",
       "status": "decided",
-      "choice": "node/14423150836",
-      "method": "human",
       "human": {
         "choice": "node/14423150836",
         "editor": "nawashiro",
         "editedAt": "2026-11-28T21:50:31Z"
-      }
+      },
+      "choice": "node/14423150836",
+      "method": "human"
     }
   }
 }

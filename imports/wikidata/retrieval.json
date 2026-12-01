@@ -1,8 +1,8 @@
 {
   "sourceId": "wikidata",
-  "retrievedAt": "2026-11-23T06:33:50+00:00",
+  "retrievedAt": "2026-12-01T21:15:51+00:00",
   "endpoint": "https://www.wikidata.org/w/api.php",
   "qidCount": 101,
   "pages": 3,
-  "rawSha256": "d4cb41946666c076024c41c86f188f39b372db4a218d51ac4a56246c84e6bf54"
+  "rawSha256": "c5c1818f7f059d0cd81712c167d9c1e12f70d8e8a24770df6e5e6b4acf3f0bb4"
 }
